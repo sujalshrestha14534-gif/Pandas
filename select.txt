@@ -1,0 +1,18 @@
+1-square brackets
+2-boolean conditons
+
+selectinfg columns
+1- a series
+2- dataframe multiple copies of a data
+
+column=df["Column name"]
+subset=df["column1", "Column2","...."]
+
+Filtering rows
+boolean indexing
+
+#based on single condition
+filtered rows =df[df["Salary]>5000]
+
+#combine multiple conditions
+filtered_rows=df[(df["column1"]>value) and (df["column2"]<8000)]

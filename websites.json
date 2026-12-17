@@ -1,0 +1,125 @@
+
+{
+    "websites": [
+        {
+            "id": 1,
+            "name": "Google",
+            "url": "https://www.google.com",
+            "category": "Search Engine",
+            "description": "A popular search engine",
+            "rating": 4.9
+        },
+        {
+            "id": 2,
+            "name": "YouTube",
+            "url": "https://www.youtube.com",
+            "category": "Video Sharing",
+            "description": "A platform for watching and sharing videos",
+            "rating": 4.8
+        },
+        {
+            "id": 3,
+            "name": "Facebook",
+            "url": "https://www.facebook.com",
+            "category": "Social Media",
+            "description": "A social networking platform",
+            "rating": 4.5
+        },
+        {
+            "id": 4,
+            "name": "Instagram",
+            "url": "https://www.instagram.com",
+            "category": "Social Media",
+            "description": "A photo and video sharing platform",
+            "rating": 4.6
+        },
+        {
+            "id": 5,
+            "name": "Wikipedia",
+            "url": "https://www.wikipedia.org",
+            "category": "Education",
+            "description": "A free online encyclopedia",
+            "rating": 4.7
+        },
+        {
+            "id": 6,
+            "name": "GitHub",
+            "url": "https://github.com",
+            "category": "Programming",
+            "description": "A platform for hosting and managing code",
+            "rating": 4.8
+        },
+        {
+            "id": 7,
+            "name": "Stack Overflow",
+            "url": "https://stackoverflow.com",
+            "category": "Programming",
+            "description": "A question and answer website for programmers",
+            "rating": 4.7
+        },
+        {
+            "id": 8,
+            "name": "Amazon",
+            "url": "https://www.amazon.com",
+            "category": "Shopping",
+            "description": "An online shopping platform",
+            "rating": 4.6
+        },
+        {
+            "id": 9,
+            "name": "Netflix",
+            "url": "https://www.netflix.com",
+            "category": "Entertainment",
+            "description": "An online movie and television streaming service",
+            "rating": 4.5
+        },
+        {
+            "id": 10,
+            "name": "LinkedIn",
+            "url": "https://www.linkedin.com",
+            "category": "Professional Networking",
+            "description": "A platform for professional connections and jobs",
+            "rating": 4.4
+        },
+        {
+            "id": 11,
+            "name": "Reddit",
+            "url": "https://www.reddit.com",
+            "category": "Community",
+            "description": "An online discussion and community platform",
+            "rating": 4.5
+        },
+        {
+            "id": 12,
+            "name": "OpenAI",
+            "url": "https://openai.com",
+            "category": "Artificial Intelligence",
+            "description": "An AI research and technology company",
+            "rating": 4.9
+        },
+        {
+            "id": 13,
+            "name": "W3Schools",
+            "url": "https://www.w3schools.com",
+            "category": "Education",
+            "description": "A website for learning programming languages",
+            "rating": 4.6
+        },
+        {
+            "id": 14,
+            "name": "Python",
+            "url": "https://www.python.org",
+            "category": "Programming",
+            "description": "The official website of Python",
+            "rating": 4.9
+        },
+        {
+            "id": 15,
+            "name": "BBC",
+            "url": "https://www.bbc.com",
+            "category": "News",
+            "description": "An international news organization",
+            "rating": 4.5
+        }
+    ]
+}

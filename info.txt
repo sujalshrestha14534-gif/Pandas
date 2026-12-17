@@ -1,0 +1,6 @@
+This method
+1. no of rows and column
+2. name of column
+3.int 64 and float 64 count
+4. no null count
+5. memory usage of the data frame
